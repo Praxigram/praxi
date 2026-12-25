@@ -6,7 +6,7 @@
 
 <p align="center"><b>Frictionless Agency.</b></p>
 
-<p align="center">Run Claude Code, Codex, pi or any agent side by side on your Mac.</p>
+<p align="center">Run teams of coding agents on your Mac and get clear decisions, ready to answer.</p>
 
 <p align="center">
   <a href="https://www.praxigram.com/?utm_source=github&utm_medium=referral&utm_campaign=praxi_repo&utm_content=readme_website">Website</a> ·
@@ -41,12 +41,12 @@ Works on macOS 13 or later.
 
 ## What you get
 
-- **Your agents in one window.** Give each agent its own terminal and see at a glance which are active and which are idle.
-- **Several projects at once.** Work on different projects, or several features of one project, in parallel. Each session keeps its own terminals, open files, layout, prompts, scratchpad and notes, just as you left them.
-- **See what your agents start.** tmux sessions your agents start in a Praxigram terminal show up as new tabs. Others wait under their project, one click on **Attach** away. The skill that comes with Praxigram teaches your agents how this works.
-- **Agents keep running.** Sessions live in tmux, so your agents keep going after you quit the app. Reopen it and they're right where you left them.
-- **An editor for your prompts.** Write long prompts in Markdown and send them to the terminal you pick with ⌘↵.
-- **Linked Markdown notes.** Keep plain .md notes that link to each other right next to the terminals they belong to.
+- **Decisions, ready to answer.** Every team's asks land in one Inbox with the context, options, and recommended choice first. Press 1 to answer, or ask for simpler words, and your answer goes back to the agent that asked.
+- **Run teams, not a crowd.** Organize agents with leads, helpers, and independent checks using the built-in team playbook, or write your own.
+- **Your agents in the tools you use.** Start Claude Code, Codex, pi, OpenCode, or another CLI you add, side by side in real terminals.
+- **Several projects in parallel.** Work on different projects, or multiple features of one project, at once. A blocked task says what it waits on and what comes next.
+- **This Mac or another over SSH.** Run local projects on your disk, or connect remote Macs over SSH from the same workspace.
+- **Agents keep running.** Terminals live in tmux, so your agents keep working after you quit or update the app. Reopen it and they're right where you left them.
 
 ## Feedback
 
